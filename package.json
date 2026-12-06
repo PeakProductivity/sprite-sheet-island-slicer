@@ -1,0 +1,30 @@
+{
+  "name": "sprite-sheet-island-slicer",
+  "version": "1.0.0",
+  "description": "Zero-dependency ESM library and CLI for sprite sheet alpha-island BFS detection, uniform grid slicing, GPU Power-of-Two / RGBA8 VRAM auditing, and escaped TexturePacker JSON, CSS sprites, and Godot .tres exports.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "sprite-island-slicer": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test test/slicer.test.js"
+  },
+  "keywords": [
+    "sprite-sheet",
+    "texture-atlas",
+    "alpha-island",
+    "bfs-flood-fill",
+    "gpu-vram",
+    "power-of-two",
+    "phaser",
+    "godot",
+    "css-sprites",
+    "gamedev"
+  ],
+  "homepage": "https://apps66.com/sprite-sheet-slicer",
+  "license": "MIT"
+}
